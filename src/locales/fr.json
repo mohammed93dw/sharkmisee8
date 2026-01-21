@@ -1,0 +1,139 @@
+{
+  "recharge": "recharger",
+  "history": "historique",
+  "support": "support",
+  "logout": "se déconnecter",
+  "login": {
+    "loginButton": "connexion"
+  },
+  "startRecharge": "commencer la recharge",
+  "switchLanguage": "changer de langue",
+  "toggleNavigation": "basculer la navigation",
+  "home": {
+    "title": "recharge rapide pour vos comptes de paris",
+    "subtitle": "utilisez les méthodes marocaines locales pour recharger instantanément votre solde 1xbet, linebet et melbet.",
+    "supportedPlatforms": "plateformes supportées",
+    "featuresTitle": "sécurisé, simple et supporté",
+    "featuresSubtitle": "nous privilégions votre sécurité et votre commodité avec un processus simplifié et un support expert.",
+    "feature1Title": "cryptage multi-couches",
+    "feature1Desc": "vos données sont protégées avec shark auth, garantissant la sécurité de chaque transaction.",
+    "feature2Title": "vérification manuelle",
+    "feature2Desc": "tous les fonds sont vérifiés par des agents humains pour prévenir la fraude et garantir l'exactitude.",
+    "feature3Title": "support ia expert",
+    "feature3Desc": "obtenez une aide instantanée de notre expert système alimenté par gemini, formé pour le maroc."
+  },
+  "footer": {
+    "rights": "tous droits réservés.",
+    "privacy": "politique de confidentialité",
+    "terms": "conditions d'utilisation"
+  },
+  "loginPage": {
+    "title": "connexion sécurisée",
+    "description": "entrez vos informations pour accéder à votre tableau de bord.",
+    "signUpDescription": "créez un nouveau compte pour commencer.",
+    "emailLabel": "email",
+    "passwordLabel": "mot de passe",
+    "forgotPassword": "mot de passe oublié?",
+    "loginButton": "se connecter",
+    "googleLoginButton": "se connecter avec google",
+    "noAccount": "pas de compte?",
+    "hasAccount": "vous avez déjà un compte?",
+    "signUp": "s'inscrire"
+  },
+  "dashboard": {
+    "recharge": {
+      "title": "nouvelle recharge",
+      "description": "suivez les étapes pour recharger votre compte. tous les paiements sont vérifiés manuellement pour votre sécurité.",
+      "execute": "exécuter la transaction"
+    },
+    "step1": {
+      "title": "sélectionnez la plateforme"
+    },
+    "step2": {
+      "title": "votre identité",
+      "label": "uid de pari",
+      "helper": "entrez votre uid de pari exactement comme indiqué dans votre application."
+    },
+    "step3": {
+      "title": "mode de paiement",
+      "minDeposit": "le dépôt minimum est de 20 dh.",
+      "bankTransfer": "virement bancaire",
+      "cash": "cash plus / wafacash",
+      "inwi": "recharge inwi",
+      "other": "Autre méthode",
+      "otherInstructions": "Vous souhaitez utiliser un autre moyen de paiement ? Contactez-nous sur WhatsApp pour voir si nous pouvons l'accepter.",
+      "otherInstructions_v2": "Contactez-nous pour vous renseigner sur d'autres méthodes de paiement.",
+      "cashInstructions": "déposez dans votre agence la plus proche avec ces informations:",
+      "recipientName": "nom du destinataire",
+      "recipientPhone": "téléphone du destinataire",
+      "inwiInstructions": "envoyez une carte de recharge inwi à ce numéro:",
+      "inwiInstructions_v2": "Vous pouvez recharger avec des cartes Inwi à partir de 50 DH. Rechargez via Inwi ou contactez-nous sur WhatsApp.",
+      "inwiNote": "note: 50 dh = 4$, 100 dh = 9$, etc. seuls les multiples sont acceptés.",
+      "inwiTotal": "Recharge totale"
+    },
+    "step4": {
+      "title": "vérification manuelle",
+      "line1": "pour finaliser, envoyez une \"capture d'écran\" de votre reçu de paiement à notre agent sur whatsapp.",
+      "line2": "le statut de votre commande passera à 'approuvé' une fois vérifié.",
+      "button": "envoyer le reçu sur whatsapp"
+    },
+    "bankInfo": {
+      "title": "💸 Informations sur le virement bancaire 💸",
+      "instructionsTitle": "⛔ Virement minimum : 50 DH ⛔",
+      "instructions": "📌 Comment recharger :\n1. Envoyez le montant à l'un des comptes bancaires ci-dessous.\n2. Prenez une capture d'écran du virement.\n3. Envoyez la capture d'écran via le site web pour confirmation.",
+      "recipientName": "nom du bénéficiaire",
+      "accountNumber": "numéro de compte (rib)",
+      "bankName": "Nom de la banque",
+      "reason": "Motif du virement",
+      "cih": "CIH Bank",
+      "attijariwafa": "Attijariwafa Bank",
+      "barid": "Barid Bank"
+    },
+    "history": {
+      "title": "historique des transactions",
+      "description": "suivez vos récentes commandes de recharge.",
+      "ref": "référence",
+      "platform": "plateforme",
+      "amount": "montant",
+      "status": "statut",
+      "date": "date"
+    },
+    "statistics": {
+      "title": "statistiques"
+    },
+    "summary": {
+      "totalDeposited": "total déposé",
+      "pendingOrders": "commandes en attente",
+      "approvedOrders": "commandes approuvées",
+      "vipReward": "récompense vip"
+    },
+    "ai": {
+      "title": "expert système",
+      "description": "demandez de l'aide à notre ia alimentée par gemini.",
+      "comingSoon": "interface de chat ia bientôt disponible...",
+      "button": "ouvrir le chat de support"
+    }
+  },
+  "historyPage": {
+    "title": "historique et statistiques",
+    "description": "examinez l'activité et les performances de votre compte."
+  },
+  "status": {
+    "pending": "en attente",
+    "approved": "approuvé",
+    "rejected": "rejeté",
+    "processing": "en traitement",
+    "completed": "terminé",
+    "flagged": "signalé"
+  },
+  "admin": {
+    "settings": {
+        "title": "Paramètres du site",
+        "description": "Gérer les méthodes de paiement et les promotions pour l'ensemble du site.",
+        "paymentMethods": "Méthodes de paiement",
+        "promotions": "Promotions",
+        "addNewMethod": "Ajouter une nouvelle méthode",
+        "addNewPromotion": "Ajouter une nouvelle promotion"
+    }
+  }
+}

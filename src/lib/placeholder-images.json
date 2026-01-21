@@ -1,0 +1,80 @@
+{
+  "sharkmiseLogo": {
+    "src": "/images/logos/sharkmise.png",
+    "width": 160,
+    "height": 160,
+    "hint": "shark logo"
+  },
+  "xbetLogo": {
+    "src": "/images/logos/1xbet.png",
+    "width": 120,
+    "height": 40,
+    "hint": "betting logo"
+  },
+  "linebetLogo": {
+    "src": "/images/logos/linebet.png",
+    "width": 120,
+    "height": 40,
+    "hint": "betting logo"
+  },
+  "melbetLogo": {
+    "src": "/images/logos/melbet.png",
+    "width": 120,
+    "height": 40,
+    "hint": "betting logo"
+  },
+  "cihLogo": {
+    "src": "/images/logos/cih.png",
+    "width": 24,
+    "height": 24,
+    "hint": "bank logo"
+  },
+  "attijariwafaLogo": {
+    "src": "/images/logos/attijariwafa.png",
+    "width": 24,
+    "height": 24,
+    "hint": "bank logo"
+  },
+  "baridLogo": {
+    "src": "/images/logos/barid.png",
+    "width": 24,
+    "height": 24,
+    "hint": "bank logo"
+  },
+  "cashplusLogo": {
+    "src": "/images/logos/cashplus.png",
+    "width": 24,
+    "height": 24,
+    "hint": "payment logo"
+  },
+  "wafacashLogo": {
+    "src": "/images/logos/wafacash.png",
+    "width": 24,
+    "height": 24,
+    "hint": "payment logo"
+  },
+  "inwiLogo": {
+    "src": "/images/logos/inwi.png",
+    "width": 24,
+    "height": 24,
+    "hint": "telecom logo"
+  },
+  "userAvatar1": {
+    "src": "https://picsum.photos/seed/avatar1/40/40",
+    "width": 40,
+    "height": 40,
+    "hint": "user avatar"
+  },
+  "userAvatar2": {
+    "src": "https://picsum.photos/seed/avatar2/40/40",
+    "width": 40,
+    "height": 40,
+    "hint": "user avatar"
+  },
+  "agentAvatar1": {
+    "src": "https://picsum.photos/seed/agent1/40/40",
+    "width": 40,
+    "height": 40,
+    "hint": "user avatar"
+  }
+}

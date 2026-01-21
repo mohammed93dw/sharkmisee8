@@ -1,0 +1,179 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "User Profile",
+      "description": "Represents a user's profile in the application.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "description": "The user's unique ID from Firebase Authentication."
+        },
+        "email": {
+          "type": "string",
+          "format": "email",
+          "description": "The user's email address."
+        },
+        "displayName": {
+          "type": "string",
+          "description": "The user's display name."
+        },
+        "photoURL": {
+          "type": "string",
+          "format": "uri",
+          "description": "URL of the user's profile picture."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Timestamp of when the user profile was created."
+        }
+      },
+      "required": ["uid", "email", "createdAt"]
+    },
+    "Transaction": {
+      "title": "Transaction",
+      "description": "Represents a single transaction for a user.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "The unique identifier for the transaction."
+        },
+        "userId": {
+          "type": "string",
+          "description": "The ID of the user who made the transaction."
+        },
+        "userName": {
+          "type": "string",
+          "description": "The name of the user."
+        },
+        "userEmail": {
+          "type": "string",
+          "format": "email",
+          "description": "The email of the user who made the transaction."
+        },
+        "platform": {
+          "type": "string",
+          "description": "The platform for the recharge (e.g., 1xbet, linebet)."
+        },
+        "playerId": {
+          "type": "string",
+          "description": "The user's player ID for the selected platform."
+        },
+        "amount": {
+          "type": "number",
+          "description": "The amount of the transaction."
+        },
+        "status": {
+          "type": "string",
+          "description": "The status of the transaction.",
+          "enum": ["pending", "processing", "completed", "rejected", "flagged"]
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "The timestamp when the transaction was created."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "The timestamp when the transaction was last updated."
+        },
+        "receiptImageUrl": {
+          "type": "string",
+          "description": "URL of the uploaded transaction receipt."
+        }
+      },
+      "required": ["id", "userId", "userName", "userEmail", "platform", "playerId", "amount", "status", "createdAt"]
+    },
+    "AdminUser": {
+      "title": "Admin User",
+      "description": "Represents a user with administrative privileges.",
+      "type": "object",
+      "properties": {
+        "email": {
+          "type": "string",
+          "format": "email"
+        },
+        "addedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["email", "addedAt"]
+    },
+    "PaymentMethod": {
+      "title": "Payment Method",
+      "description": "Defines a payment method available to users.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string", "description": "e.g., 'CIH Bank', 'Cash Plus'" },
+        "type": { "type": "string", "enum": ["bank_transfer", "cash_deposit", "inwi_recharge", "other"] },
+        "logoKey": { "type": "string", "description": "A key from placeholder-images.json" },
+        "enabled": { "type": "boolean" },
+        "details": {
+          "type": "object",
+          "properties": {
+            "recipientName": { "type": "string" },
+            "accountNumber": { "type": "string" },
+            "reason": { "type": "string" },
+            "recipientPhone": { "type": "string" },
+            "instructions_v2": { "type": "string" },
+            "conversionRates": { "type": "array", "items": { "type": "string" } }
+          }
+        }
+      },
+      "required": ["id", "name", "type", "logoKey", "enabled"]
+    },
+    "Promotion": {
+        "title": "Promotion",
+        "description": "Represents a promotional offer.",
+        "type": "object",
+        "properties": {
+            "id": { "type": "string" },
+            "title": { "type": "string" },
+            "description": { "type": "string" },
+            "bonusPercentage": { "type": "number" },
+            "active": { "type": "boolean" }
+        },
+        "required": ["id", "title", "active"]
+    }
+  },
+  "auth": {
+    "providers": ["password", "google.com"]
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": {
+        "$ref": "#/entities/UserProfile"
+      },
+      "description": "Stores user profile information. Document ID is the user's UID."
+    },
+    "/transactions/{transactionId}": {
+      "schema": {
+        "$ref": "#/entities/Transaction"
+      },
+      "description": "Stores all user transactions."
+    },
+    "/admins/{userId}": {
+      "schema": {
+        "$ref": "#/entities/AdminUser"
+      },
+      "description": "Collection of users who have admin access. Document ID is the user's UID."
+    },
+    "/paymentMethods/{methodId}": {
+        "schema": {
+            "$ref": "#/entities/PaymentMethod"
+        },
+        "description": "Stores configuration for available payment methods."
+    },
+    "/promotions/{promotionId}": {
+        "schema": {
+            "$ref": "#/entities/Promotion"
+        },
+        "description": "Stores promotional offers."
+    }
+  }
+}

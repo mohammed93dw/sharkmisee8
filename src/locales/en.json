@@ -1,0 +1,139 @@
+{
+  "recharge": "recharge",
+  "history": "history",
+  "support": "support",
+  "logout": "log out",
+  "login": {
+    "loginButton": "log in"
+  },
+  "startRecharge": "start recharge",
+  "switchLanguage": "switch language",
+  "toggleNavigation": "toggle navigation menu",
+  "home": {
+    "title": "fast recharge for your betting accounts",
+    "subtitle": "use local moroccan methods to top up your 1xbet, linebet, and melbet balance instantly.",
+    "supportedPlatforms": "supported platforms",
+    "featuresTitle": "secure, simple, and supported",
+    "featuresSubtitle": "we prioritize your security and convenience with a streamlined process and expert support.",
+    "feature1Title": "multi-layer encryption",
+    "feature1Desc": "your data is protected with shark auth, ensuring every transaction is secure.",
+    "feature2Title": "manual verification",
+    "feature2Desc": "all funds are verified by human agents to prevent fraud and ensure accuracy.",
+    "feature3Title": "expert ai support",
+    "feature3Desc": "get instant help from our gemini-powered system expert, trained for morocco."
+  },
+  "footer": {
+    "rights": "all rights reserved.",
+    "privacy": "privacy policy",
+    "terms": "terms of service"
+  },
+  "loginPage": {
+    "title": "secure login",
+    "description": "enter your details to access your dashboard.",
+    "signUpDescription": "create a new account to get started.",
+    "emailLabel": "email",
+    "passwordLabel": "password",
+    "forgotPassword": "forgot password?",
+    "loginButton": "log in",
+    "googleLoginButton": "login with google",
+    "noAccount": "no account?",
+    "hasAccount": "already have an account?",
+    "signUp": "sign up"
+  },
+  "dashboard": {
+    "recharge": {
+      "title": "new recharge",
+      "description": "follow the steps to top up your account. all payments are manually verified for your security.",
+      "execute": "execute transaction"
+    },
+    "step1": {
+      "title": "select platform"
+    },
+    "step2": {
+      "title": "your identity",
+      "label": "player id",
+      "helper": "enter your betting uid exactly as shown in your app."
+    },
+    "step3": {
+      "title": "payment method",
+      "minDeposit": "minimum deposit is 20 dh.",
+      "bankTransfer": "bank transfer",
+      "cash": "cash plus / wafacash",
+      "inwi": "recharge inwi",
+      "other": "Other method",
+      "otherInstructions": "Want to use another payment method? Contact us on WhatsApp to see if we can accommodate it.",
+      "otherInstructions_v2": "Contact us to inquire about other payment methods.",
+      "cashInstructions": "deposit at your nearest agency with these details:",
+      "recipientName": "recipient name",
+      "recipientPhone": "recipient phone",
+      "inwiInstructions": "send an inwi recharge card to this number:",
+      "inwiInstructions_v2": "You can top up with Inwi cards starting from 50 DH. Top up via Inwi recharge or contact us on WhatsApp.",
+      "inwiNote": "note: 50 dh = 4$, 100 dh = 9$, etc. only multiples are accepted.",
+      "inwiTotal": "Total recharge"
+    },
+    "step4": {
+      "title": "manual verification",
+      "line1": "to finalize, send a \"screen shot\" of your payment receipt to our agent on whatsapp.",
+      "line2": "your order status will be updated to 'approved' once verified.",
+      "button": "send receipt on whatsapp"
+    },
+    "bankInfo": {
+      "title": "💸 Bank Transfer Info 💸",
+      "instructionsTitle": "⛔ Minimum transfer: 50 DH ⛔",
+      "instructions": "📌 How to top up:\n1. Send the amount to one of the bank accounts below.\n2. Take a screenshot of the transfer.\n3. Send the screenshot via website for confirmation.",
+      "recipientName": "recipient name",
+      "accountNumber": "account number (rib)",
+      "bankName": "Bank Name",
+      "reason": "Reason for transfer",
+      "cih": "CIH Bank",
+      "attijariwafa": "Attijariwafa Bank",
+      "barid": "Barid Bank"
+    },
+    "history": {
+      "title": "transaction history",
+      "description": "track your recent recharge orders.",
+      "ref": "reference",
+      "platform": "platform",
+      "amount": "amount",
+      "status": "status",
+      "date": "date"
+    },
+    "statistics": {
+      "title": "statistics"
+    },
+    "summary": {
+      "totalDeposited": "total deposited",
+      "pendingOrders": "pending orders",
+      "approvedOrders": "approved orders",
+      "vipReward": "vip reward"
+    },
+    "ai": {
+      "title": "system expert",
+      "description": "ask our gemini-powered ai for help.",
+      "comingSoon": "ai chat interface coming soon...",
+      "button": "open support chat"
+    }
+  },
+  "historyPage": {
+    "title": "history & statistics",
+    "description": "review your account activity and performance."
+  },
+  "status": {
+    "pending": "pending",
+    "approved": "approved",
+    "rejected": "rejected",
+    "processing": "processing",
+    "completed": "completed",
+    "flagged": "flagged"
+  },
+   "admin": {
+    "settings": {
+        "title": "Site Settings",
+        "description": "Manage payment methods and promotions for the entire site.",
+        "paymentMethods": "Payment Methods",
+        "promotions": "Promotions",
+        "addNewMethod": "Add New Method",
+        "addNewPromotion": "Add New Promotion"
+    }
+  }
+}
